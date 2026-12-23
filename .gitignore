@@ -1,0 +1,15 @@
+# ---- Java / Maven (Part A) ----
+part-a-cucumber/target/
+*.class
+
+# ---- Node / Cypress (Part B) ----
+part-b-cypress/node_modules/
+part-b-cypress/cypress/videos/
+part-b-cypress/cypress/screenshots/
+npm-debug.log*
+
+# ---- OS / editor ----
+.DS_Store
+.idea/
+.vscode/
+*.iml
