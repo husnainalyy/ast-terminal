@@ -1,24 +1,38 @@
-# Automated Software Testing — Final Lab (CSE482)
+# Automated Software Testing — Lab Project (CSE482)
 
-COMSATS University Islamabad, Lahore Campus — BSE Semester 8.
-Three self-contained parts, each in its own folder.
+Course: Automated Software Testing (BSE, Semester 8) · COMSATS University Islamabad, Lahore Campus
 
-| Part | Topic | Folder | How to run |
-|------|-------|--------|------------|
-| **A** | BDD with **Cucumber 7 + JUnit 5** (Shopping Cart) | [`part-a-cucumber/`](part-a-cucumber/) | `cd part-a-cucumber && mvn test` |
-| **B** | E2E with **Cypress** (saucedemo.com) | [`part-b-cypress/`](part-b-cypress/) | `cd part-b-cypress && npm install && npx cypress run` |
-| **C** | **DVWA SQL Injection** (High) write-up | [`part-c-dvwa/`](part-c-dvwa/) | Read [`WALKTHROUGH.md`](part-c-dvwa/WALKTHROUGH.md); run in local DVWA |
+This repository contains all three parts of the final lab project, each in its own folder.
 
-## Results at a glance
+| Part | Topic | Folder | Status |
+|------|-------|--------|--------|
+| A | BDD with Cucumber (Shopping Cart) | [`PartA-Cucumber/`](PartA-Cucumber/) | ✅ 17/17 scenarios pass |
+| B | E2E testing with Cypress (SauceDemo) | [`PartB-Cypress/`](PartB-Cypress/) | ✅ Task-1 + Task-2 specs pass |
+| C | Penetration testing — DVWA SQL Injection (High) | [`PartC-DVWA-SQLi/`](PartC-DVWA-SQLi/) | ✅ Full writeup + answers |
 
-- **Part A:** `Tests run: 21, Failures: 0, Errors: 0` — HTML + JSON reports in `part-a-cucumber/reports/`.
-- **Part B:** `All specs passed! 12 tests, 12 passing` across 5 spec files.
-- **Part C:** full 8-stage SQLi walkthrough, hash dump, cracked passwords, and all 6 questions answered.
+## Quick start
 
-## Requirements
+```bash
+# Part A — Cucumber (Java 17+, Maven)
+cd PartA-Cucumber && mvn clean test
 
-- Part A: JDK 17+ and Maven
-- Part B: Node.js 18+ and npm
-- Part C: a **local** DVWA instance (XAMPP/Docker) — lab use only
+# Part B — Cypress (Node 18+)
+cd PartB-Cypress && npm install && npm test
+```
 
-Each folder has its own README with full details.
+Each part has its own README with full setup, run commands and how every lab requirement maps to
+the code.
+
+- **Part A** — `shop.Cart` under test, a Gherkin feature file, step definitions, hooks, a data
+  table, a scenario outline, custom parameter types, tags, HTML/JSON reports, and a shared `World`
+  via picocontainer.
+- **Part B** — login / navigation / form tests, assertion types, a negative assertion, an alias,
+  a custom `cy.login()` command, and `beforeEach` hooks, organised under `cypress/e2e/task1` and
+  `cypress/e2e/task2`.
+- **Part C** — DVWA SQL Injection (High) walkthrough: Stages 1–8, every query with an explanation,
+  the full hash dump, cracked plaintexts, and answers to all six questions. **Local DVWA lab only.**
+
+## Screenshots
+
+All run and attack screenshots are in [`Images/`](Images) and are also embedded in
+`Lab-Project-Submission.docx`.

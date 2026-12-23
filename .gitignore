@@ -1,15 +1,11 @@
-# ---- Java / Maven (Part A) ----
-part-a-cucumber/target/
-*.class
+# Node / Cypress
+node_modules/
+PartB-Cypress/cypress/screenshots/
+PartB-Cypress/cypress/videos/
 
-# ---- Node / Cypress (Part B) ----
-part-b-cypress/node_modules/
-part-b-cypress/cypress/videos/
-part-b-cypress/cypress/screenshots/
-npm-debug.log*
+# Maven
+target/
 
-# ---- OS / editor ----
+# OS
 .DS_Store
-.idea/
-.vscode/
-*.iml
+SP23-BSE-110.zip
